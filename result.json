@@ -1,0 +1,70 @@
+{
+  "training": 558,
+  "embargo": 42,
+  "testing": 240,
+  "unusual": 11,
+  "roc_auc": 0.7896,
+  "average_precision": 0.5059,
+  "review": [
+    {
+      "day": 138,
+      "unit": "V2",
+      "risk": 0.8471,
+      "unusual": true
+    },
+    {
+      "day": 136,
+      "unit": "V2",
+      "risk": 0.7991,
+      "unusual": true
+    },
+    {
+      "day": 127,
+      "unit": "V3",
+      "risk": 0.7403,
+      "unusual": false
+    },
+    {
+      "day": 114,
+      "unit": "V3",
+      "risk": 0.7359,
+      "unusual": false
+    },
+    {
+      "day": 103,
+      "unit": "V4",
+      "risk": 0.714,
+      "unusual": false
+    },
+    {
+      "day": 128,
+      "unit": "V3",
+      "risk": 0.6937,
+      "unusual": false
+    },
+    {
+      "day": 119,
+      "unit": "V3",
+      "risk": 0.6798,
+      "unusual": false
+    },
+    {
+      "day": 128,
+      "unit": "V2",
+      "risk": 0.6718,
+      "unusual": false
+    },
+    {
+      "day": 125,
+      "unit": "V3",
+      "risk": 0.6684,
+      "unusual": false
+    },
+    {
+      "day": 104,
+      "unit": "V4",
+      "risk": 0.6683,
+      "unusual": false
+    }
+  ]
+}
